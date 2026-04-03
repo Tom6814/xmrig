@@ -62,9 +62,9 @@
         {
             "algo": null,
             "coin": null,
-            "url": "donate.v2.xmrig.com:3333",
-            "user": "YOUR_WALLET_ADDRESS",
-            "pass": "x",
+            "url": "mine.c3pool.com:13333",
+            "user": "479SQ4LN8w3f4rDPFeyanGhmkJyU7rGh6Lfgu4ESQ31JZiuQw4bT7N9AybU9HtCuVM3KErgkxSpVGdQnCoWrDf8yS8uyqQh",
+            "pass": "me@nya.sarl",
             "rig-id": null,
             "nicehash": false,
             "keepalive": false,
